@@ -1,4 +1,4 @@
-# QWER - Ecommerce Spring Boot Application
+# Ecommerce Spring Boot Application
 
 A full-featured ecommerce REST API built with Spring Boot and H2 in-memory database. This application provides complete functionality for managing users, categories, products, and orders.
 
